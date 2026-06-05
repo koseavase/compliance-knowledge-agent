@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What are the data retention policies for customer financial records?",
+    "ground_truth": "Customer financial records must be retained for 7 years after account closure per regulatory requirements.",
+    "relevant_documents": ["policy_doc_001", "policy_doc_045"],
+    "expected_confidence": 0.95
+  },
+  {
+    "question": "What is the maximum transaction amount for wire transfers without additional approval?",
+    "ground_truth": "Wire transfers under $50,000 can be processed with standard approval. Amounts over $50,000 require executive review.",
+    "relevant_documents": ["policy_doc_078", "policy_doc_089"],
+    "expected_confidence": 0.92
+  },
+  {
+    "question": "How should suspicious activity be reported internally?",
+    "ground_truth": "Suspicious activity must be reported to the Compliance Department within 24 hours via the internal alert system.",
+    "relevant_documents": ["policy_doc_034", "audit_findings_2025"],
+    "expected_confidence": 0.88
+  },
+  {
+    "question": "What are the KYC requirements for corporate accounts?",
+    "ground_truth": "Corporate accounts require verification of business registration, beneficial ownership documentation, and authorized signatories.",
+    "relevant_documents": ["policy_doc_156", "regulatory_bulletin_789"],
+    "expected_confidence": 0.91
+  },
+  {
+    "question": "What audit logs must be maintained for account changes?",
+    "ground_truth": "All account modifications must log user ID, timestamp, change type, old value, new value, and approval chain.",
+    "relevant_documents": ["policy_doc_203", "policy_doc_210"],
+    "expected_confidence": 0.94
+  },
+  {
+    "question": "How often must compliance training be completed?",
+    "ground_truth": "All employees must complete annual compliance training, with quarterly refresher sessions for high-risk roles.",
+    "relevant_documents": ["policy_doc_067", "policy_doc_068"],
+    "expected_confidence": 0.90
+  },
+  {
+    "question": "What is the escalation path for denied loan applications?",
+    "ground_truth": "Denied applications can be escalated to Senior Credit Officer for review, then to VP of Lending for final decision.",
+    "relevant_documents": ["policy_doc_145", "audit_findings_2024"],
+    "expected_confidence": 0.87
+  },
+  {
+    "question": "What documentation is required for high-risk jurisdictions?",
+    "ground_truth": "High-risk jurisdictions require enhanced due diligence including source of funds verification and beneficial ownership disclosure.",
+    "relevant_documents": ["regulatory_bulletin_456", "policy_doc_189"],
+    "expected_confidence": 0.89
+  },
+  {
+    "question": "How must customer complaints be tracked and resolved?",
+    "ground_truth": "Complaints must be logged in CRM, assigned within 24 hours, and resolved within 15 business days with documentation.",
+    "relevant_documents": ["policy_doc_298", "policy_doc_299"],
+    "expected_confidence": 0.92
+  },
+  {
+    "question": "What are the security requirements for remote access?",
+    "ground_truth": "Remote access requires VPN, multi-factor authentication, encrypted storage, and session timeout after 30 minutes of inactivity.",
+    "relevant_documents": ["policy_doc_412", "policy_doc_413"],
+    "expected_confidence": 0.93
+  }
+]

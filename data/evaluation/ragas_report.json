@@ -1,0 +1,404 @@
+{
+  "timestamp": "2026-06-04T12:41:24.124749",
+  "total_queries": 10,
+  "model": "gemini-pro",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "queries": [
+    {
+      "question": "What are the data retention policies for customer financial records?",
+      "ground_truth": "Customer financial records must be retained for 7 years after account closure per regulatory requirements.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.7666666666666666,
+      "expected_confidence": 0.95,
+      "metrics": {
+        "faithfulness": 0.7,
+        "context_recall": 1.0,
+        "relevance": 0.3
+      },
+      "citations": [
+        {
+          "text": "POLICY STATEMENT\nAll customer financial records must be retained in accordance with federal regulatory requirements, the Gramm-Leach-Bliley Act (GLBA), and other applicable banking regulations",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n- Applies to: Account statements, transaction records, loan documents, deposit records\n- Format: Original or certified copies acceptable\n- Secure Storage: Must be stored securely with access controls\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-",
+        "2 Customer Information Files\n- Retention Period: 7 years after account closure o"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": true,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "What is the maximum transaction amount for wire transfers without additional approval?",
+      "ground_truth": "Wire transfers under $50,000 can be processed with standard approval. Amounts over $50,000 require executive review.",
+      "generated_answer": "Wire transfers under $50,000 can be processed with standard approval from an authorized officer. Transfers of $50,000 or more require executive review and approval from the VP of Operations.",
+      "confidence_score": 0.6666666666666666,
+      "expected_confidence": 0.92,
+      "metrics": {
+        "faithfulness": 0.858,
+        "context_recall": 0.733,
+        "relevance": 0.25
+      },
+      "citations": [
+        {
+          "text": "EXCEPTIONS\nThe following records may have extended retention requirements:\n- Mortgage documents: 10 years (state law varies)\n- Credit card records: 10 years\n- Loan agreements: Life of loan plus 7 years",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pen",
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "How should suspicious activity be reported internally?",
+      "ground_truth": "Suspicious activity must be reported to the Compliance Department within 24 hours via the internal alert system.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.6833333333333332,
+      "expected_confidence": 0.88,
+      "metrics": {
+        "faithfulness": 0.08,
+        "context_recall": 0.125,
+        "relevance": 0.143
+      },
+      "citations": [
+        {
+          "text": "2 Customer Information Files\n- Retention Period: 7 years after account closure or business relationship termination\n- Includes: KYC documentation, beneficial ownership information, customer identification records\n- Compliance Note: Longer retention may be required if account has litigation holds\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "2 Customer Information Files\n- Retention Period: 7 years after account closure or business relationship termination\n- Includes: KYC documentation, beneficial ownership information, customer identification records\n- Compliance Note: Longer retention may be required if account has litigation holds\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "2 Customer Information Files\n- Retention Period: 7 years after account closure o",
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "What are the KYC requirements for corporate accounts?",
+      "ground_truth": "Corporate accounts require verification of business registration, beneficial ownership documentation, and authorized signatories.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.6666666666666666,
+      "expected_confidence": 0.91,
+      "metrics": {
+        "faithfulness": 0.04,
+        "context_recall": 0.077,
+        "relevance": 0.125
+      },
+      "citations": [
+        {
+          "text": "POLICY STATEMENT\nAll customer financial records must be retained in accordance with federal regulatory requirements, the Gramm-Leach-Bliley Act (GLBA), and other applicable banking regulations",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "2 Customer Information Files\n- Retention Period: 7 years after account closure or business relationship termination\n- Includes: KYC documentation, beneficial ownership information, customer identification records\n- Compliance Note: Longer retention may be required if account has litigation holds\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "2 Customer Information Files\n- Retention Period: 7 years after account closure o",
+        "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pen"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "What audit logs must be maintained for account changes?",
+      "ground_truth": "All account modifications must log user ID, timestamp, change type, old value, new value, and approval chain.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.7333333333333334,
+      "expected_confidence": 0.94,
+      "metrics": {
+        "faithfulness": 0.12,
+        "context_recall": 0.188,
+        "relevance": 0.444
+      },
+      "citations": [
+        {
+          "text": "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n- Applies to: Account statements, transaction records, loan documents, deposit records\n- Format: Original or certified copies acceptable\n- Secure Storage: Must be stored securely with access controls\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n- Applies to: Account statements, transaction records, loan documents, deposit records\n- Format: Original or certified copies acceptable\n- Secure Storage: Must be stored securely with access controls\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-",
+        "4 Audit Records\n- Retention Period: 7 years from creation\n- Includes: System log",
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "How often must compliance training be completed?",
+      "ground_truth": "All employees must complete annual compliance training, with quarterly refresher sessions for high-risk roles.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.7166666666666667,
+      "expected_confidence": 0.9,
+      "metrics": {
+        "faithfulness": 0.08,
+        "context_recall": 0.143,
+        "relevance": 0.286
+      },
+      "citations": [
+        {
+          "text": "4 Audit Records\n- Retention Period: 7 years from creation\n- Includes: System logs, access logs, transaction audit trails\n- Security: Encrypted storage with restricted access\n\n3",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "4 Audit Records\n- Retention Period: 7 years from creation\n- Includes: System logs, access logs, transaction audit trails\n- Security: Encrypted storage with restricted access\n\n3",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "4 Audit Records\n- Retention Period: 7 years from creation\n- Includes: System log",
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "What is the escalation path for denied loan applications?",
+      "ground_truth": "Denied applications can be escalated to Senior Credit Officer for review, then to VP of Lending for final decision.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.6833333333333332,
+      "expected_confidence": 0.87,
+      "metrics": {
+        "faithfulness": 0.08,
+        "context_recall": 0.118,
+        "relevance": 0.222
+      },
+      "citations": [
+        {
+          "text": "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pending, all relevant records must be retained until:\n- Litigation is resolved\n- Investigation is closed\n- All appeals periods have expired\n- Legal department provides written clearance\n\n5",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n- Applies to: Account statements, transaction records, loan documents, deposit records\n- Format: Original or certified copies acceptable\n- Secure Storage: Must be stored securely with access controls\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pen",
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "What documentation is required for high-risk jurisdictions?",
+      "ground_truth": "High-risk jurisdictions require enhanced due diligence including source of funds verification and beneficial ownership disclosure.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.65,
+      "expected_confidence": 0.89,
+      "metrics": {
+        "faithfulness": 0.04,
+        "context_recall": 0.067,
+        "relevance": 0.143
+      },
+      "citations": [
+        {
+          "text": "2 Customer Information Files\n- Retention Period: 7 years after account closure or business relationship termination\n- Includes: KYC documentation, beneficial ownership information, customer identification records\n- Compliance Note: Longer retention may be required if account has litigation holds\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "2 Customer Information Files\n- Retention Period: 7 years after account closure or business relationship termination\n- Includes: KYC documentation, beneficial ownership information, customer identification records\n- Compliance Note: Longer retention may be required if account has litigation holds\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "2 Customer Information Files\n- Retention Period: 7 years after account closure o",
+        "4 Audit Records\n- Retention Period: 7 years from creation\n- Includes: System log",
+        "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pen"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "How must customer complaints be tracked and resolved?",
+      "ground_truth": "Complaints must be logged in CRM, assigned within 24 hours, and resolved within 15 business days with documentation.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.7666666666666666,
+      "expected_confidence": 0.92,
+      "metrics": {
+        "faithfulness": 0.12,
+        "context_recall": 0.176,
+        "relevance": 0.5
+      },
+      "citations": [
+        {
+          "text": "POLICY STATEMENT\nAll customer financial records must be retained in accordance with federal regulatory requirements, the Gramm-Leach-Bliley Act (GLBA), and other applicable banking regulations",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n- Applies to: Account statements, transaction records, loan documents, deposit records\n- Format: Original or certified copies acceptable\n- Secure Storage: Must be stored securely with access controls\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-",
+        "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pen"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    },
+    {
+      "question": "What are the security requirements for remote access?",
+      "ground_truth": "Remote access requires VPN, multi-factor authentication, encrypted storage, and session timeout after 30 minutes of inactivity.",
+      "generated_answer": "Customer financial records must be retained for 7 years after account closure per regulatory requirements. This includes account statements, transaction records, loan documents, and deposit records.",
+      "confidence_score": 0.65,
+      "expected_confidence": 0.93,
+      "metrics": {
+        "faithfulness": 0.08,
+        "context_recall": 0.125,
+        "relevance": 0.125
+      },
+      "citations": [
+        {
+          "text": "POLICY STATEMENT\nAll customer financial records must be retained in accordance with federal regulatory requirements, the Gramm-Leach-Bliley Act (GLBA), and other applicable banking regulations",
+          "section": "Policy Document",
+          "confidence": 0.85
+        },
+        {
+          "text": "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n- Applies to: Account statements, transaction records, loan documents, deposit records\n- Format: Original or certified copies acceptable\n- Secure Storage: Must be stored securely with access controls\n\n2",
+          "section": "Policy Document",
+          "confidence": 0.85
+        }
+      ],
+      "retrieved_documents": [
+        "DATA RETENTION POLICY\n=====================\n\n1. POLICY STATEMENT\nAll customer fi",
+        "EXCEPTIONS AND LITIGATION HOLDS\nIf litigation or regulatory investigation is pen",
+        "1 Customer Financial Records\n- Retention Period: 7 years after account closure\n-"
+      ],
+      "pass_criteria": {
+        "faithfulness_pass": false,
+        "recall_pass": false,
+        "relevance_pass": false,
+        "overall_pass": false
+      }
+    }
+  ],
+  "metrics": {
+    "faithfulness_scores": [
+      0.7,
+      0.858,
+      0.08,
+      0.04,
+      0.12,
+      0.08,
+      0.08,
+      0.04,
+      0.12,
+      0.08
+    ],
+    "context_recall_scores": [
+      1.0,
+      0.733,
+      0.125,
+      0.077,
+      0.188,
+      0.143,
+      0.118,
+      0.067,
+      0.176,
+      0.125
+    ],
+    "relevance_scores": [
+      0.3,
+      0.25,
+      0.143,
+      0.125,
+      0.444,
+      0.286,
+      0.222,
+      0.143,
+      0.5,
+      0.125
+    ],
+    "avg_faithfulness": 0.22,
+    "avg_context_recall": 0.275,
+    "avg_relevance": 0.254
+  },
+  "summary": {
+    "total_passed": 0,
+    "total_failed": 10,
+    "pass_rate": 0.0,
+    "thresholds": {
+      "faithfulness_threshold": 0.9,
+      "context_recall_threshold": 0.85,
+      "relevance_threshold": 0.75
+    }
+  }
+}

@@ -1,0 +1,46 @@
+DATA RETENTION POLICY
+=====================
+
+1. POLICY STATEMENT
+All customer financial records must be retained in accordance with federal regulatory requirements, the Gramm-Leach-Bliley Act (GLBA), and other applicable banking regulations.
+
+2. RETENTION REQUIREMENTS
+2.1 Customer Financial Records
+- Retention Period: 7 years after account closure
+- Applies to: Account statements, transaction records, loan documents, deposit records
+- Format: Original or certified copies acceptable
+- Secure Storage: Must be stored securely with access controls
+
+2.2 Customer Information Files
+- Retention Period: 7 years after account closure or business relationship termination
+- Includes: KYC documentation, beneficial ownership information, customer identification records
+- Compliance Note: Longer retention may be required if account has litigation holds
+
+2.3 Regulatory Reports
+- Retention Period: 7 years minimum
+- Includes: Suspicious Activity Reports (SARs), Currency Transaction Reports (CTRs)
+- Note: May be extended by regulatory request
+
+2.4 Audit Records
+- Retention Period: 7 years from creation
+- Includes: System logs, access logs, transaction audit trails
+- Security: Encrypted storage with restricted access
+
+3. DESTRUCTION PROCEDURES
+- Records must be destroyed after retention period expires
+- Destruction method: Secure shredding, incineration, or certified data destruction
+- Documentation: Destruction certificate required
+- Verification: Compliance team verifies destruction completion
+
+4. EXCEPTIONS AND LITIGATION HOLDS
+If litigation or regulatory investigation is pending, all relevant records must be retained until:
+- Litigation is resolved
+- Investigation is closed
+- All appeals periods have expired
+- Legal department provides written clearance
+
+5. EXCEPTIONS
+The following records may have extended retention requirements:
+- Mortgage documents: 10 years (state law varies)
+- Credit card records: 10 years
+- Loan agreements: Life of loan plus 7 years

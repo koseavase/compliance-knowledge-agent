@@ -1,0 +1,50 @@
+SUSPICIOUS ACTIVITY REPORTING POLICY
+====================================
+
+1. OVERVIEW
+This policy establishes procedures for identifying, documenting, and reporting suspicious activity in accordance with Anti-Money Laundering (AML) regulations and the Bank Secrecy Act (BSA).
+
+2. REPORTING TIMELINE
+All suspicious activity must be reported to the Compliance Department within 24 hours of detection.
+
+3. REPORTING MECHANISM
+- Internal Reporting: Use the internal alert system (SecureAlert platform)
+- Email Subject: "[URGENT] Suspicious Activity Report - [Account Number]"
+- Escalation: Compliance Department immediately notifies Senior Compliance Officer
+- External Reporting: Compliance files Suspicious Activity Report (SAR) with FinCEN within 30 days of detection
+
+4. WHAT CONSTITUTES SUSPICIOUS ACTIVITY
+- Unusual transaction patterns inconsistent with customer profile
+- Large round-dollar transfers to high-risk jurisdictions
+- Multiple failed login attempts or account access anomalies
+- Structuring (multiple deposits designed to avoid reporting thresholds)
+- Identity theft indicators
+- Potential sanctions violations
+- Unusual wire transfer destinations
+
+5. DOCUMENTATION REQUIREMENTS
+When reporting suspicious activity, include:
+- Account holder name and customer ID
+- Nature of suspicious activity
+- Transaction details (amount, date, beneficiary)
+- Relevant transaction history
+- Risk assessment (low/medium/high)
+- Supporting documentation
+
+6. INTERNAL ESCALATION PATH
+1. Detection by front-line staff or system monitoring
+2. Internal Alert System notification to Compliance
+3. Compliance Officer initial assessment
+4. Senior Compliance Officer review
+5. Director of Compliance approval
+6. Filing of SAR if warranted
+
+7. CONFIDENTIALITY
+- SAR filings are confidential
+- No notification to customer unless legally required
+- Staff who file SARs cannot disclose the filing
+- Violation of confidentiality may result in civil penalties
+
+8. TRAINING REQUIREMENTS
+All employees must complete AML/BSA training annually.
+Front-line staff require quarterly refresher training.

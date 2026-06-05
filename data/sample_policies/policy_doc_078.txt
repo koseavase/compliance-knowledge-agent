@@ -1,0 +1,47 @@
+WIRE TRANSFER POLICY
+====================
+
+1. OVERVIEW
+This policy outlines the procedures and requirements for processing wire transfer requests in accordance with federal banking regulations and internal compliance standards.
+
+2. TRANSACTION LIMITS
+- Standard Approval Threshold: Wire transfers under $50,000 can be processed with standard approval from a single authorized officer.
+- Executive Review Required: Wire transfers of $50,000 or more require executive review and approval from the VP of Operations.
+- Daily Limit: No single account may transfer more than $500,000 in a single day without special board approval.
+
+3. APPROVAL WORKFLOW
+3.1 For transfers under $50,000:
+  - Customer initiates wire transfer request
+  - System validates account has sufficient funds
+  - Single authorized officer approves
+  - Transfer processes within 1-2 business hours
+
+3.2 For transfers $50,000 or more:
+  - Customer initiates wire transfer request
+  - System validates account has sufficient funds
+  - First authorized officer reviews (confirms customer identity, legitimate request)
+  - Executive (VP Operations) provides final approval
+  - Transfer processes within 2-4 business hours
+  - Executive approval documented in audit trail
+
+4. REQUIRED DOCUMENTATION
+- Valid customer identification
+- Authorization from account holder
+- Wire transfer instruction form (completed and signed)
+- Source of funds verification for amounts over $250,000
+
+5. FRAUD PREVENTION
+All wire transfers are subject to fraud detection systems that monitor for:
+- Unusual transaction patterns
+- High-risk jurisdictions
+- Suspicious beneficiary accounts
+- Timing inconsistencies
+
+6. AUDIT TRAIL
+All wire transfers must maintain complete audit trail including:
+- Request timestamp
+- Approving officer ID and name
+- Amount and currency
+- Beneficiary details
+- Processing timestamp
+- Final status (approved/rejected)
